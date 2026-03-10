@@ -20,7 +20,11 @@ Expert iOS/Swift development skills for AI coding agents, built on the [Agent Sk
 ## Installation
 
 ```bash
-npx skills add SH-OH/ios-agent-skills
+# Install all skills
+npx skills add SH-OH/ios-agent-skills -y
+
+# Install a specific skill
+npx skills add SH-OH/ios-agent-skills --skill swift-coding-standards
 ```
 
 ## Usage
